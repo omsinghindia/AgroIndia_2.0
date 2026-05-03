@@ -1,0 +1,326 @@
+/* Admin scheme hub — tabs + Active Schemes and sibling panels */
+.admin-schemes-workspace .nav-tabs {
+  border-bottom: 2px solid rgba(26, 107, 47, 0.2);
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.admin-schemes-workspace .nav-tabs .nav-link {
+  border: 1px solid transparent;
+  border-radius: 10px 10px 0 0;
+  color: #334155;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 10px 16px;
+}
+
+.admin-schemes-workspace .nav-tabs .nav-link:hover {
+  border-color: rgba(26, 107, 47, 0.25);
+  color: #156b32;
+}
+
+.admin-schemes-workspace .nav-tabs .nav-link.active {
+  color: #fff;
+  background: linear-gradient(135deg, #0f4a24 0%, #1a6b2f 50%, #1a3d6b 100%);
+  border-color: transparent;
+}
+
+.admin-schemes-workspace .tab-pane {
+  padding-top: 8px;
+}
+
+.asw-panel {
+  padding: 4px 0 24px;
+}
+
+.asw-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.asw-panel-head h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f2418;
+  letter-spacing: -0.02em;
+}
+
+.asw-panel-head p {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: #64748b;
+  max-width: 520px;
+}
+
+/* Active schemes toolbar + stats */
+.asw-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px 18px;
+  margin-bottom: 18px;
+  padding: 16px 18px;
+  background: linear-gradient(180deg, #f8faf8 0%, #f1f5f9 100%);
+  border-radius: 14px;
+  border: 1px solid rgba(30, 58, 95, 0.08);
+}
+
+.asw-toolbar-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 200px;
+  flex: 1 1 220px;
+}
+
+.asw-toolbar-field label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin: 0;
+}
+
+.asw-search {
+  border: 1.5px solid #c8ddd0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  width: 100%;
+  background: #fff;
+}
+
+.asw-search:focus {
+  outline: none;
+  border-color: #1a6b2f;
+  box-shadow: 0 0 0 3px rgba(26, 107, 47, 0.15);
+}
+
+.asw-toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.asw-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.asw-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.asw-btn-primary {
+  background: linear-gradient(135deg, #156b32, #1a5c8f);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(21, 107, 50, 0.25);
+}
+
+.asw-btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(21, 107, 50, 0.3);
+}
+
+.asw-btn-ghost {
+  background: #fff;
+  color: #1e3a2f;
+  border: 1.5px solid #c8ddd0;
+}
+
+.asw-btn-ghost:hover:not(:disabled) {
+  background: #eef7f0;
+  border-color: #1a6b2f;
+}
+
+.asw-btn-danger-outline {
+  background: #fff;
+  color: #b91c1c;
+  border: 1.5px solid #fecaca;
+}
+
+.asw-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.asw-stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  border: 1px solid rgba(30, 58, 95, 0.08);
+  box-shadow: 0 4px 16px rgba(15, 36, 24, 0.04);
+}
+
+.asw-stat-card--accent {
+  background: linear-gradient(135deg, #0f4a24 0%, #1a6b2f 100%);
+  color: #fff;
+  border: none;
+}
+
+.asw-stat-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+
+.asw-stat-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.asw-table-wrap {
+  overflow-x: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(30, 58, 95, 0.1);
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(15, 36, 24, 0.06);
+}
+
+.asw-table-wrap table {
+  margin-bottom: 0;
+  font-size: 0.88rem;
+}
+
+.asw-table-wrap thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f0f7f2 !important;
+  color: #0f2418;
+  font-weight: 700;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #c8ddd0 !important;
+  white-space: nowrap;
+  padding: 12px 10px !important;
+}
+
+.asw-table-wrap tbody td {
+  vertical-align: middle;
+  padding: 10px !important;
+  border-color: #eef2f0 !important;
+}
+
+.asw-table-wrap tbody tr:hover {
+  background: rgba(26, 107, 47, 0.04);
+}
+
+.asw-actions-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.asw-actions-cell .btn {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.asw-badge-pending {
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.asw-subview-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.asw-subview-bar .btn {
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.asw-empty {
+  text-align: center;
+  padding: 48px 24px;
+  color: #64748b;
+  background: #f8fafc;
+  border-radius: 14px;
+  border: 1px dashed #cbd5e1;
+}
+
+.asw-modal-detail {
+  display: grid;
+  gap: 0;
+}
+
+.asw-modal-detail-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eef2f0;
+  font-size: 0.9rem;
+}
+
+.asw-modal-detail-row th,
+.asw-modal-detail-row .asw-dt-label {
+  font-weight: 700;
+  color: #475569;
+  margin: 0;
+  text-align: left;
+}
+
+.asw-modal-detail-row td,
+.asw-modal-detail-row .asw-dt-value {
+  margin: 0;
+  color: #0f172a;
+}
+
+@media (max-width: 576px) {
+  .asw-modal-detail-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Analysis / graph sections */
+.asw-analysis-header {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f2418;
+  margin: 16px 0 12px;
+}
+
+.asw-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+  align-items: flex-end;
+}
+
+.asw-filter-row .form-select {
+  min-width: 180px;
+  border-radius: 10px;
+  border: 1.5px solid #c8ddd0;
+}

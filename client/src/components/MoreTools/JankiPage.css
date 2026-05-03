@@ -1,0 +1,652 @@
+/* —— JANKI: IoT dashboard —— */
+.janki-shell {
+  min-height: calc(100vh - 60px);
+  background:
+    radial-gradient(ellipse 100% 60% at 50% -10%, rgba(99, 102, 241, 0.18), transparent 50%),
+    radial-gradient(ellipse 60% 40% at 100% 30%, rgba(139, 92, 246, 0.12), transparent 45%),
+    linear-gradient(180deg, #f5f3ff 0%, #ede9fe 35%, #e2e8f0 100%);
+}
+
+.janki-page {
+  margin-top: 60px;
+  padding: clamp(1.25rem, 4vw, 2.5rem) clamp(1rem, 3vw, 2rem) 3.5rem;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.janki-hero {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+  box-shadow:
+    0 4px 6px rgba(15, 23, 42, 0.06),
+    0 20px 50px rgba(79, 70, 229, 0.12);
+}
+
+.janki-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(237, 233, 254, 0.92) 50%, rgba(221, 214, 254, 0.85) 100%),
+    repeating-linear-gradient(
+      -18deg,
+      transparent,
+      transparent 10px,
+      rgba(99, 102, 241, 0.05) 10px,
+      rgba(99, 102, 241, 0.05) 11px
+    );
+  pointer-events: none;
+}
+
+.janki-hero-inner {
+  position: relative;
+  padding: clamp(1.75rem, 5vw, 2.5rem) clamp(1.5rem, 4vw, 2.75rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.janki-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4c1d95;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.1);
+}
+
+.janki-hero-title {
+  margin: 0 0 0.85rem;
+  line-height: 1.05;
+}
+
+.janki-hero-title-mark {
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  background: linear-gradient(120deg, #3730a3 0%, #6366f1 40%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.janki-lead {
+  margin: 0 auto 1.35rem;
+  font-size: clamp(1rem, 2.2vw, 1.12rem);
+  line-height: 1.65;
+  color: #475569;
+  max-width: 42rem;
+  font-weight: 500;
+}
+
+.janki-hero-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+}
+
+.janki-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #4338ca;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  border: 1px solid rgba(99, 102, 241, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.janki-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.15);
+}
+
+.janki-chip svg {
+  font-size: 1rem;
+  color: #6366f1;
+}
+
+/* Dashboard */
+.janki-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.janki-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+@media (min-width: 768px) {
+  .janki-kpi-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.janki-kpi {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.1rem 1.15rem;
+  border: 1px solid rgba(99, 102, 241, 0.12);
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.janki-kpi-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+}
+
+.janki-kpi-value {
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #1e1b4b;
+  line-height: 1.15;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.janki-kpi-value--ok {
+  font-size: 1.35rem;
+  color: #15803d;
+}
+
+.janki-kpi-value--ok svg {
+  font-size: 1.5rem;
+}
+
+.janki-kpi-unit {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #64748b;
+}
+
+.janki-kpi-hint {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.janki-dash-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 960px) {
+  .janki-dash-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .janki-panel--connection {
+    grid-column: 1 / -1;
+  }
+
+  .janki-panel--chart {
+    grid-column: 1 / -1;
+  }
+
+  .janki-panel--alerts {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Your device — connection panel */
+.janki-panel--connection {
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  background: linear-gradient(145deg, #f8fafc 0%, #eef2ff 55%, #faf5ff 100%);
+}
+
+.janki-connection-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.85rem;
+}
+
+.janki-connection-device {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.janki-connection-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #1e1b4b;
+}
+
+.janki-connection-id {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.janki-connection-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.35rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.janki-connection-status svg {
+  font-size: 1.25rem;
+}
+
+.janki-connection-status--on {
+  color: #166534;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  box-shadow: 0 4px 14px rgba(34, 197, 94, 0.2);
+}
+
+.janki-connection-status--off {
+  color: #991b1b;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.12);
+}
+
+.janki-connection-hint {
+  margin: 0;
+  max-width: 28rem;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.janki-connection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  justify-content: center;
+  margin-top: 0.25rem;
+}
+
+.janki-conn-btn {
+  min-width: 8.5rem;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.92rem;
+  font-weight: 800;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.janki-conn-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.janki-conn-btn:not(:disabled):not(:active):hover {
+  transform: translateY(-1px);
+}
+
+.janki-conn-btn--connect {
+  color: #fff;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  border-color: rgba(22, 163, 74, 0.5);
+  box-shadow: 0 4px 16px rgba(34, 197, 94, 0.35);
+}
+
+.janki-conn-btn--connect:not(:disabled):hover {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+}
+
+.janki-conn-btn--disconnect {
+  color: #991b1b;
+  background: #fff;
+  border-color: #fca5a5;
+}
+
+.janki-conn-btn--disconnect:not(:disabled):hover {
+  background: #fef2f2;
+  border-color: #f87171;
+}
+
+.janki-panel {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid rgba(99, 102, 241, 0.1);
+  box-shadow:
+    0 2px 4px rgba(15, 23, 42, 0.03),
+    0 12px 32px rgba(15, 23, 42, 0.06);
+}
+
+.janki-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.janki-panel-head h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.janki-panel-head h2 svg {
+  color: #6366f1;
+  font-size: 1.15rem;
+}
+
+.janki-panel-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6366f1;
+  background: #eef2ff;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+}
+
+.janki-panel-tag--demo {
+  color: #b45309;
+  background: #fffbeb;
+}
+
+.janki-panel-foot {
+  margin: 1rem 0 0;
+  font-size: 0.78rem;
+  color: #94a3b8;
+  line-height: 1.45;
+}
+
+/* Spark chart */
+.janki-spark {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 140px;
+  padding: 0.5rem 0;
+}
+
+.janki-spark-bar-wrap {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.janki-spark-bar {
+  width: 100%;
+  min-height: 8%;
+  border-radius: 4px 4px 2px 2px;
+  background: linear-gradient(180deg, #818cf8 0%, #6366f1 100%);
+  opacity: 0.92;
+  transition: opacity 0.2s ease;
+}
+
+.janki-spark-bar-wrap:hover .janki-spark-bar {
+  opacity: 1;
+}
+
+/* Devices */
+.janki-device-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.janki-device {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.janki-device-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.janki-device-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+  background: #cbd5e1;
+}
+
+.janki-device-dot--on {
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+}
+
+.janki-device-name {
+  display: block;
+  font-weight: 800;
+  font-size: 0.88rem;
+  color: #0f172a;
+}
+
+.janki-device-meta {
+  display: block;
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 0.15rem;
+}
+
+.janki-device-status {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #64748b;
+}
+
+.janki-device-status svg {
+  font-size: 0.95rem;
+}
+
+/* Readings */
+.janki-readings {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.janki-reading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.75rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fafafa 0%, #f1f5f9 100%);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.janki-reading-icon {
+  font-size: 1.25rem;
+  color: #6366f1;
+  flex-shrink: 0;
+}
+
+.janki-reading-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+}
+
+.janki-reading-value {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-top: 0.15rem;
+}
+
+/* Toggles */
+.janki-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.janki-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.janki-toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.janki-toggle-ui {
+  width: 44px;
+  height: 26px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  flex-shrink: 0;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.janki-toggle-ui::after {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  top: 2px;
+  left: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.janki-toggle input:checked + .janki-toggle-ui {
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+}
+
+.janki-toggle input:checked + .janki-toggle-ui::after {
+  transform: translateX(18px);
+}
+
+.janki-toggle input:focus-visible + .janki-toggle-ui {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+
+/* Alerts */
+.janki-alert-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.janki-alert {
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+.janki-alert--warn {
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  color: #92400e;
+}
+
+.janki-alert--ok {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+}
+
+/* Links */
+.janki-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.janki-link-tile {
+  flex: 1 1 140px;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #4338ca;
+  text-decoration: none;
+  border-radius: 12px;
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  background: #fafaff;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.janki-link-tile:hover {
+  background: #eef2ff;
+  border-color: #6366f1;
+}

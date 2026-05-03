@@ -1,0 +1,195 @@
+.soil-adv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: flex-end;
+  margin-bottom: 1.25rem;
+}
+
+.soil-adv-toolbar label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(0, 0, 0, 0.5);
+  margin-bottom: 0.35rem;
+}
+
+.soil-adv-search {
+  min-width: 220px;
+  flex: 1;
+  max-width: 320px;
+}
+
+.soil-adv-search input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+.soil-source-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.soil-source-pill.sample {
+  background: rgba(241, 196, 15, 0.18);
+  color: #7d6608;
+  border: 1px solid rgba(241, 196, 15, 0.45);
+}
+
+.soil-source-pill.live {
+  background: rgba(46, 204, 113, 0.15);
+  color: #1a6b2f;
+  border: 1px solid rgba(46, 204, 113, 0.35);
+}
+
+.soil-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.soil-kpi-card {
+  text-align: left;
+  padding: 1rem 1.1rem;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f8faf9 0%, #eef5f0 100%);
+  border: 1px solid rgba(26, 107, 47, 0.12);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.soil-kpi-card .kpi-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: rgba(0, 0, 0, 0.45);
+  margin-bottom: 0.35rem;
+}
+
+.soil-kpi-card .kpi-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #143c22;
+  line-height: 1.2;
+}
+
+.soil-kpi-card .kpi-sub {
+  font-size: 0.8rem;
+  color: rgba(0, 0, 0, 0.55);
+  margin-top: 0.25rem;
+}
+
+.soil-insight {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.7);
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: rgba(15, 52, 96, 0.04);
+  border-left: 4px solid #2ecc71;
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+.soil-chart-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.soil-table-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.soil-table-wrap table {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.soil-table-wrap thead th {
+  background: #0f2133;
+  color: #e8f4ec;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: none;
+  padding: 0.65rem 0.85rem;
+}
+
+.soil-table-wrap tbody td {
+  padding: 0.6rem 0.85rem;
+  vertical-align: middle;
+}
+
+.soil-table-wrap tbody tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.soil-bar-cell {
+  min-width: 120px;
+}
+
+.soil-bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.soil-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2ecc71, #1a6b2f);
+  transition: width 0.35s ease;
+}
+
+.soil-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.soil-btn-csv {
+  border: none;
+  border-radius: 10px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #0f2133;
+  color: #e8f4ec;
+}
+
+.soil-btn-csv:hover {
+  opacity: 0.92;
+}
+
+.soil-muted {
+  color: rgba(0, 0, 0, 0.55);
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+@media (max-width: 576px) {
+  .soil-kpi-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

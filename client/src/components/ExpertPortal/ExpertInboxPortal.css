@@ -1,0 +1,129 @@
+@keyframes ep-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Expert inbox — dark theme inside AgroIndia expert portal */
+.ex-inbox-root--portal {
+  max-width: none !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-head h1 {
+  color: #f8fafc !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-head p {
+  color: #94a3b8 !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-toolbar {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.ex-inbox-root--portal .ex-inbox-toolbar > div:first-child {
+  text-align: center;
+  width: 100%;
+  flex: 1 1 100%;
+  padding-right: 5.5rem;
+  box-sizing: border-box;
+}
+
+.ex-inbox-root--portal .ex-inbox-refresh {
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(18, 26, 43, 0.8);
+  color: #e2e8f0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.ex-inbox-root--portal .ex-inbox-refresh:hover:not(:disabled) {
+  border-color: rgba(52, 211, 153, 0.45);
+  color: #34d399;
+}
+
+.ex-inbox-root--portal .ex-inbox-refresh:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 520px) {
+  .ex-inbox-root--portal .ex-inbox-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ex-inbox-root--portal .ex-inbox-toolbar > div:first-child {
+    padding-right: 0;
+    order: 2;
+  }
+
+  .ex-inbox-root--portal .ex-inbox-refresh {
+    position: static;
+    align-self: flex-end;
+    order: 1;
+    margin-bottom: 0.35rem;
+  }
+}
+
+.ex-inbox-root--portal .ex-inbox-list {
+  background: rgba(18, 26, 43, 0.92) !important;
+  border-color: rgba(148, 163, 184, 0.15) !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-list-title {
+  border-bottom-color: rgba(148, 163, 184, 0.12) !important;
+  color: #94a3b8 !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-row {
+  background: transparent !important;
+  border-bottom-color: rgba(148, 163, 184, 0.1) !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-row:hover {
+  background: rgba(255, 255, 255, 0.04) !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-row--active {
+  background: rgba(52, 211, 153, 0.1) !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-row-name {
+  color: #f1f5f9 !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-muted {
+  color: #64748b !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-chat {
+  background: rgba(18, 26, 43, 0.92) !important;
+  border-color: rgba(148, 163, 184, 0.15) !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-empty {
+  color: #64748b !important;
+}
+
+.ex-inbox-root--portal .ex-inbox-textarea {
+  background: rgba(15, 23, 42, 0.6) !important;
+  border-color: rgba(148, 163, 184, 0.2) !important;
+  color: #e2e8f0 !important;
+}

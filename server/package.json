@@ -1,0 +1,31 @@
+{
+  "name": "ssipfinalround",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node scripts/seedDemoData.js",
+    "verify:api": "node scripts/verify-api-live.js",
+    "test": "node scripts/verify-api-live.js"
+  },
+  "author": "Vishvas patel",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "cookie-parse": "^0.4.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "generate-unique-id": "^2.0.1",
+    "moment": "^2.29.4",
+    "mongoose": "^6.8.0",
+    "otp-generator": "^4.0.0",
+    "socket.io": "^4.5.4",
+    "socket.io-client": "^4.5.4",
+    "twilio": "^3.84.0",
+    "validator": "^13.7.0"
+  }
+}

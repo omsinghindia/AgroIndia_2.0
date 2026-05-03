@@ -1,0 +1,183 @@
+/* Shared shell for admin tools — visual rhythm matches Dashboard */
+.admin-tool-page {
+  min-height: 100vh;
+  padding: 72px 20px 48px;
+  max-width: 1520px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #eef5ef 0%, #e4ebf4 38%, #f0f3f8 100%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+}
+
+.admin-tool-page *,
+.admin-tool-page *::before,
+.admin-tool-page *::after {
+  box-sizing: border-box;
+}
+
+.admin-tool-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.admin-tool-hero {
+  padding: 22px 26px 26px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #0a2e18 0%, #156b32 45%, #1a3d6b 100%);
+  color: #fff;
+  box-shadow: 0 18px 48px rgba(10, 46, 24, 0.32);
+}
+
+.admin-tool-kicker {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  opacity: 0.88;
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+.admin-tool-hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.admin-tool-desc {
+  margin: 0;
+  max-width: 720px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  opacity: 0.9;
+}
+
+.admin-tool-desc--center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.admin-tool-panel {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid rgba(30, 58, 95, 0.08);
+  box-shadow: 0 12px 40px rgba(18, 42, 35, 0.07);
+  padding: 28px 24px 32px;
+  overflow-x: auto;
+}
+
+@media (min-width: 768px) {
+  .admin-tool-panel {
+    padding: 32px 36px 40px;
+  }
+}
+
+.admin-tool-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.95);
+}
+
+.admin-tool-toolbar label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #475569;
+  margin: 0;
+}
+
+.admin-tool-select {
+  min-width: 200px;
+  padding: 10px 36px 10px 14px;
+  font-size: 0.9rem;
+  border: 1.5px solid #c8ddd0;
+  border-radius: 10px;
+  background: #fafdfb;
+  color: #14261a;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%231a6b2f' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+.admin-tool-select:focus {
+  outline: none;
+  border-color: #1a6b2f;
+  box-shadow: 0 0 0 3px rgba(26, 107, 47, 0.2);
+}
+
+.admin-tool-section-title {
+  margin: 24px 0 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #14261a;
+}
+
+.admin-tool-charts-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin-top: 16px;
+}
+
+.admin-tool-chart-box {
+  flex: 1 1 320px;
+  min-width: 280px;
+  max-width: 100%;
+}
+
+/* APMC / schemes tables inside panel */
+.admin-tool-panel .Main_admin_Schemes {
+  margin-top: 0;
+}
+
+.admin-tool-panel .Mainin_admin_Schemes {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.admin-tool-panel .test {
+  margin-top: 0;
+}
+
+/* Find farmer: form card inside panel */
+.admin-tool-find-grid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 960px) {
+  .admin-tool-find-grid {
+    grid-template-columns: minmax(280px, 420px) 1fr;
+    align-items: start;
+  }
+}
+
+.admin-tool-panel .auth-inner_findf {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  min-height: 280px;
+  margin: 0;
+}
+
+.admin-tool-panel .tablebox {
+  width: 100%;
+  margin: 0;
+}

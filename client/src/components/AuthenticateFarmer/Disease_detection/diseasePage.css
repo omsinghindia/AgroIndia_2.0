@@ -1,0 +1,238 @@
+/* Disease prediction — modern layout */
+.dp-shell {
+  min-height: calc(100vh - 56px);
+  margin-top: 56px;
+  padding: clamp(1.25rem, 4vw, 2.5rem) clamp(1rem, 3vw, 2rem) 3rem;
+  background:
+    radial-gradient(ellipse 100% 70% at 50% -15%, rgba(239, 68, 68, 0.12), transparent 50%),
+    radial-gradient(ellipse 55% 45% at 100% 20%, rgba(251, 191, 36, 0.15), transparent 45%),
+    linear-gradient(180deg, #fff7ed 0%, #fffbeb 45%, #fef3c7 100%);
+}
+
+.dp-hero {
+  max-width: 720px;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+  animation: dp-fade-up 0.55s ease both;
+}
+
+.dp-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9a3412;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 999px;
+  border: 1px solid rgba(234, 88, 12, 0.25);
+  margin-bottom: 0.65rem;
+}
+
+.dp-hero h1 {
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.5rem;
+  background: linear-gradient(120deg, #9a3412 0%, #ea580c 50%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dp-hero p {
+  margin: 0 auto;
+  max-width: 36rem;
+  font-size: 0.98rem;
+  color: #57534e;
+  line-height: 1.6;
+}
+
+.dp-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .dp-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: start;
+  }
+}
+
+.dp-card {
+  background: #fff;
+  border-radius: 20px;
+  border: 1px solid rgba(234, 88, 12, 0.15);
+  padding: 1.35rem 1.4rem;
+  box-shadow: 0 4px 24px rgba(154, 52, 18, 0.08);
+  animation: dp-fade-up 0.5s ease 0.06s both;
+}
+
+.dp-card h2 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #9a3412;
+  margin: 0 0 1rem;
+}
+
+.dp-drop {
+  border: 2px dashed rgba(234, 88, 12, 0.35);
+  border-radius: 16px;
+  padding: 1.75rem 1rem;
+  text-align: center;
+  background: linear-gradient(180deg, #fffbeb 0%, #fff 100%);
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.dp-drop:hover,
+.dp-drop:focus-within {
+  border-color: #ea580c;
+  background: #fff7ed;
+  transform: translateY(-2px);
+}
+
+.dp-drop input[type="file"] {
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+  max-width: 100%;
+}
+
+.dp-btn {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 800;
+  border: none;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+  box-shadow: 0 8px 24px rgba(234, 88, 12, 0.35);
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.dp-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.dp-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.dp-preview {
+  margin-top: 1rem;
+  border-radius: 14px;
+  overflow: hidden;
+  max-height: 220px;
+  background: #f5f5f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dp-preview img {
+  max-width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.dp-error {
+  margin-top: 0.85rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  font-size: 0.88rem;
+}
+
+.dp-result {
+  animation: dp-fade-up 0.55s ease both;
+}
+
+.dp-result h2 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #14532d;
+  margin: 0 0 1rem;
+}
+
+.dp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.dp-table th {
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  width: 38%;
+  color: #57534e;
+  font-weight: 700;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.dp-table td {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #e7e5e4;
+  color: #1c1917;
+  line-height: 1.5;
+}
+
+.dp-suggestions {
+  margin-top: 1rem;
+  padding: 1rem 1.1rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ecfdf5 0%, #fffbeb 100%);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #44403c;
+}
+
+.dp-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.dp-spinner {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 3px solid #ffedd5;
+  border-top-color: #ea580c;
+  animation: dp-spin 0.8s linear infinite;
+}
+
+@keyframes dp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

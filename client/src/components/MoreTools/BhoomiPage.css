@@ -1,0 +1,694 @@
+/* —— BHOOMI: full-page shell —— */
+.bhoomi-shell {
+  min-height: calc(100vh - 60px);
+  background:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(34, 137, 68, 0.18), transparent 50%),
+    radial-gradient(ellipse 80% 50% at 100% 50%, rgba(180, 220, 180, 0.35), transparent 45%),
+    linear-gradient(180deg, #f0faf1 0%, #e8f2ea 40%, #dfece2 100%);
+}
+
+.bhoomi-page {
+  margin-top: 60px;
+  padding: clamp(1.25rem, 4vw, 2.5rem) clamp(1rem, 3vw, 2rem) 3.5rem;
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* —— Hero —— */
+.bhoomi-hero {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: clamp(1.5rem, 4vw, 2.25rem);
+  box-shadow:
+    0 4px 6px rgba(20, 32, 22, 0.04),
+    0 20px 50px rgba(34, 137, 68, 0.12);
+}
+
+.bhoomi-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.92) 0%, rgba(232, 248, 234, 0.88) 50%, rgba(220, 250, 220, 0.75) 100%),
+    repeating-linear-gradient(
+      -12deg,
+      transparent,
+      transparent 12px,
+      rgba(34, 137, 68, 0.04) 12px,
+      rgba(34, 137, 68, 0.04) 13px
+    );
+  pointer-events: none;
+}
+
+.bhoomi-hero-inner {
+  position: relative;
+  padding: clamp(1.75rem, 5vw, 2.75rem) clamp(1.5rem, 4vw, 2.75rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bhoomi-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #1b5e20;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  border: 1px solid rgba(34, 137, 68, 0.2);
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(34, 137, 68, 0.08);
+}
+
+.bhoomi-hero-badge svg {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.bhoomi-hero-title {
+  margin: 0 0 0.85rem;
+  line-height: 1.05;
+}
+
+.bhoomi-hero-title-mark {
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  background: linear-gradient(120deg, #0d3d16 0%, #228944 45%, #4caf50 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+
+.bhoomi-hero-lead {
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  color: #2d4034;
+  line-height: 1.65;
+  max-width: 38rem;
+  margin: 0 auto 1.35rem;
+  font-weight: 500;
+}
+
+.bhoomi-hero-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+}
+
+.bhoomi-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1b4332;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 999px;
+  border: 1px solid rgba(34, 137, 68, 0.15);
+  backdrop-filter: blur(6px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bhoomi-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(34, 137, 68, 0.15);
+}
+
+.bhoomi-chip svg {
+  font-size: 1rem;
+  color: #228944;
+}
+
+/* —— Map section —— */
+.bhoomi-map-section {
+  margin-bottom: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.bhoomi-map-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.03),
+    0 16px 48px rgba(20, 40, 30, 0.1);
+  border: 1px solid rgba(34, 137, 68, 0.1);
+}
+
+.bhoomi-map-card-head {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.25rem 1.35rem 1.1rem;
+  text-align: center;
+  background: linear-gradient(145deg, #f8fff8 0%, #ecf8ee 55%, #e0f4e4 100%);
+  border-bottom: 1px solid rgba(34, 137, 68, 0.1);
+}
+
+.bhoomi-map-card-title-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+  width: 100%;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.bhoomi-map-card-title-block > div:not(.bhoomi-map-icon-wrap) {
+  width: 100%;
+}
+
+.bhoomi-map-icon-wrap {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #dcfadc 0%, #b8e6bc 100%);
+  color: #14532d;
+  font-size: 1.5rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.bhoomi-map-card-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #0f2918;
+  margin: 0 0 0.35rem;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.bhoomi-map-card-sub {
+  font-size: 0.88rem;
+  color: #4a5f52;
+  line-height: 1.5;
+  margin: 0 auto;
+  max-width: 36rem;
+  text-align: center;
+}
+
+.bhoomi-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #1b5e20;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  border: 1px solid rgba(76, 175, 80, 0.35);
+  flex-shrink: 0;
+}
+
+.bhoomi-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2e7d32;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.25);
+  animation: bhoomi-pulse 2s ease-in-out infinite;
+}
+
+@keyframes bhoomi-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(0.92);
+  }
+}
+
+.bhoomi-map-wrap {
+  position: relative;
+  height: min(54vh, 540px);
+  width: 100%;
+}
+
+.bhoomi-map-wrap .leaflet-container {
+  height: 100%;
+  width: 100%;
+  font-family: inherit;
+  z-index: 1;
+}
+
+/* Leaflet layer control — match UI */
+.bhoomi-map-wrap .leaflet-control-layers {
+  border-radius: 14px !important;
+  border: none !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12) !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.25rem 0;
+}
+
+.bhoomi-map-wrap .leaflet-control-layers-expanded {
+  padding: 0.5rem 0.65rem;
+  background: #fff;
+}
+
+.bhoomi-map-toolbar {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  z-index: 1000;
+  display: flex;
+  gap: 8px;
+}
+
+.bhoomi-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #142016;
+  background: #fff;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.bhoomi-map-btn:hover {
+  background: #f4fff4;
+  transform: translateY(-1px);
+}
+
+.bhoomi-map-btn-icon {
+  font-size: 1.05rem;
+  color: #228944;
+}
+
+/* —— Two-column grid —— */
+.bhoomi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+@media (min-width: 960px) {
+  .bhoomi-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+}
+
+.bhoomi-panel {
+  background: #fff;
+  border-radius: 20px;
+  padding: 1.5rem 1.5rem 1.4rem;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.03),
+    0 12px 36px rgba(20, 40, 30, 0.08);
+  border: 1px solid rgba(34, 137, 68, 0.08);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.bhoomi-panel:hover {
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.04),
+    0 20px 48px rgba(34, 137, 68, 0.12);
+  border-color: rgba(34, 137, 68, 0.18);
+}
+
+.bhoomi-panel-head {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1.35rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid rgba(34, 137, 68, 0.1);
+}
+
+.bhoomi-panel-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-size: 1.35rem;
+  color: #fff;
+}
+
+.bhoomi-panel-icon--sat {
+  background: linear-gradient(145deg, #2e7d32 0%, #1b5e20 100%);
+  box-shadow: 0 6px 16px rgba(46, 125, 50, 0.35);
+}
+
+.bhoomi-panel-icon--land {
+  background: linear-gradient(145deg, #1565c0 0%, #0d47a1 100%);
+  box-shadow: 0 6px 16px rgba(21, 101, 192, 0.3);
+}
+
+.bhoomi-panel-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0f2918;
+  margin: 0 0 0.2rem;
+  letter-spacing: -0.02em;
+}
+
+.bhoomi-panel-dek {
+  font-size: 0.82rem;
+  color: #5c6d60;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Feature list */
+.bhoomi-feature-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.bhoomi-feature-item {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #fafdfb 0%, #f0f7f1 100%);
+  border: 1px solid rgba(34, 137, 68, 0.08);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.bhoomi-feature-item:hover {
+  background: #f4fbf5;
+  border-color: rgba(34, 137, 68, 0.16);
+}
+
+.bhoomi-feature-icon {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #fff;
+  color: #228944;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(34, 137, 68, 0.12);
+}
+
+.bhoomi-feature-title {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #142016;
+  margin-bottom: 0.25rem;
+}
+
+.bhoomi-feature-text {
+  font-size: 0.86rem;
+  color: #4a5f52;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.bhoomi-callout {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #e3f2fd 0%, #e8f5e9 100%);
+  border: 1px solid rgba(21, 101, 192, 0.15);
+}
+
+.bhoomi-callout-icon {
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  color: #1565c0;
+  margin-top: 0.1rem;
+}
+
+.bhoomi-callout p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #2d4034;
+  font-weight: 500;
+}
+
+.bhoomi-callout strong {
+  color: #0d47a1;
+  font-weight: 800;
+}
+
+/* Satellite image analysis panel — centered */
+.bhoomi-panel--analysis {
+  text-align: center;
+}
+
+.bhoomi-panel--analysis .bhoomi-panel-head {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bhoomi-panel--analysis .bhoomi-panel-head > div:last-child {
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.bhoomi-panel--analysis .bhoomi-panel-title,
+.bhoomi-panel--analysis .bhoomi-panel-dek {
+  text-align: center;
+}
+
+.bhoomi-panel--analysis .bhoomi-feature-item {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bhoomi-panel--analysis .bhoomi-feature-item > div:last-child {
+  width: 100%;
+  max-width: 28rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bhoomi-panel--analysis .bhoomi-feature-title,
+.bhoomi-panel--analysis .bhoomi-feature-text {
+  text-align: center;
+}
+
+.bhoomi-panel--analysis .bhoomi-feature-text {
+  display: block;
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bhoomi-panel--analysis .bhoomi-callout {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bhoomi-panel--analysis .bhoomi-callout-icon {
+  margin-top: 0;
+}
+
+.bhoomi-panel--analysis .bhoomi-callout p {
+  text-align: center;
+  max-width: 38rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Farming & land analysis panel — centered header and content */
+.bhoomi-panel--metrics .bhoomi-panel-head {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bhoomi-panel--metrics .bhoomi-panel-head > div:last-child {
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.bhoomi-panel--metrics .bhoomi-panel-title,
+.bhoomi-panel--metrics .bhoomi-panel-dek {
+  text-align: center;
+}
+
+.bhoomi-panel--metrics .bhoomi-metrics-row {
+  justify-content: center;
+}
+
+.bhoomi-panel--metrics .bhoomi-footnote {
+  text-align: center;
+  max-width: 38rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Metric rings */
+.bhoomi-metrics-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.bhoomi-metric-card {
+  flex: 1 1 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
+}
+
+.bhoomi-ring {
+  --accent: #228944;
+  --bhoomi-pct: 0deg;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from -90deg,
+    var(--accent) 0deg,
+    var(--accent) var(--bhoomi-pct),
+    #e5ece7 var(--bhoomi-pct),
+    #e5ece7 360deg
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.65rem;
+  box-shadow: 0 8px 24px rgba(34, 137, 68, 0.15);
+}
+
+.bhoomi-ring--veg {
+  --accent: #2e7d32;
+}
+
+.bhoomi-ring--moist {
+  --accent: #1565c0;
+}
+
+.bhoomi-ring--land {
+  --accent: #558b2f;
+}
+
+.bhoomi-ring-inner {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.bhoomi-ring-value {
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: #142016;
+  line-height: 1;
+}
+
+.bhoomi-ring-unit {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #5c6d60;
+  align-self: center;
+}
+
+.bhoomi-metric-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  max-width: 120px;
+}
+
+.bhoomi-metric-card-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #142016;
+  line-height: 1.25;
+}
+
+.bhoomi-metric-card-hint {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #6b7a6e;
+}
+
+.bhoomi-footnote {
+  font-size: 0.75rem;
+  color: #6b7a6e;
+  line-height: 1.5;
+  margin: 1rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(34, 137, 68, 0.2);
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .bhoomi-metrics-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .bhoomi-metric-card {
+    flex-direction: row;
+    width: 100%;
+    text-align: left;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .bhoomi-metric-card-text {
+    max-width: none;
+    align-items: flex-start;
+  }
+
+  .bhoomi-ring {
+    margin-bottom: 0;
+  }
+}

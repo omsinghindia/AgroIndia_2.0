@@ -1,0 +1,19 @@
+@import "./authBrandLayout.css";
+
+/* Expert login: shared .auth-brand-left centers the promo column; form titles centered, fields full width */
+#expertlogin_form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  max-width: 100%;
+}
+
+#expertlogin_form > h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+#expertlogin_form > .auth-brand-subtitle {
+  text-align: center;
+}

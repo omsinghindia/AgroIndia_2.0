@@ -1,0 +1,33 @@
+
+.Yeild_C1{
+    /* position: absolute; */
+    border-radius: 5px;
+    margin-top: 13px;
+    width: 800;
+    /* margin-left: 2rem !important; */
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 10px;
+    background-color: rgb(255, 255, 255);
+}
+.Yeild_C2{
+    /* position: absolute; */
+    border-radius: 5px;
+    margin-top: 13px;
+    width: 700;
+    /* margin-left: 2rem !important; */
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+
+.Yeild_First_Table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+  .TableAllYield{
+    margin-top: 40px;
+  }
+
+  .TableAllskims{
+    margin-top: 35px;
+  }
